@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hemant-rgb/DSA-Practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/hemant-rgb/DSA-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Graph Theory
 |  |
 | ------- |
@@ -132,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
