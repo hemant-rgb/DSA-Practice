@@ -1,67 +1,97 @@
 class Solution {
-    public int[][] dir = {{1,0},{-1,0},{0,1},{0,-1}};
-    public int [][] grid ;
-    public int n;
-    
-    public int largestIsland(int[][] grid) {
-        this.grid = grid;
-        this.n = grid.length;
+    class DSU{
+        int[]parent;
+        int[]size;
+        DSU(int n){
+            parent= new int[n*n];
+            size = new int[n*n];
 
-        HashMap<Integer,Integer> islandSize = new HashMap<>();
-        int islandId =2;
-        int maxSize=0;
-
-        for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
-                if(grid[i][j]==1){
-                    int size = dfs(i,j,islandId);
-                    islandSize.put(islandId,size);
-                    maxSize = Math.max(maxSize,size);
-                    islandId++;
-                }
+            for(int i=0;i<n*n;i++){
+                parent[i]=i;
+                size[i]=1;
             }
         }
 
-        for(int i=0;i<n;i++){
-            for(int j=0;j<n;j++){
-                if(grid[i][j]==0){
-                    HashSet<Integer> seen = new HashSet<>();
-                    int currSize=1;
-                    for(int []d :dir){
-                        int nr = i+d[0];
-                        int nc= j + d[1];
-                        if(nr>=0 && nc>=0 && nr<n && nc<n){
-                            int id = grid[nr][nc];
-                            if(id>1 && !seen.contains(id)){
-                               currSize += islandSize.get(id);
-                               seen.add(id);
-                            }
-
-                        }
-                        
-                    }
-                    maxSize= Math.max(maxSize,currSize);
-                }
+        int find(int x){
+            if(parent[x]==x){
+                return x;
             }
+            return find(parent[x]);
         }
 
-        return maxSize;
-        
+        void union(int u , int v){
+            int parU = find(u);
+            int parV = find(v);
+
+            if(parU == parV) return;
+            else if(size[parU]<=size[parV]){
+                parent[parU]=parV;
+                size[parV]+=size[parU];
+
+            }else{
+                parent[parV]=parU;
+                size[parU]+=size[parV];
+            }
+        }
+        int sizeOf(int x){
+            return size[find(x)];
+        }
     }
 
-    public int dfs(int r,int c,int islandId){
-        if(r<0 || c<0 || r>=n || c>=n || grid[r][c]!=1){
-            return 0;
+    private boolean isValid(int row , int col ,int size){
+        if(row>=0 && row <size && col>=0 && col<size){
+            return true;
         }
-        int size =1;
-        grid[r][c]=islandId;
+        return false;
+    }
+    public int largestIsland(int[][] grid) {
+        int n = grid.length;
+        DSU ds = new DSU(n);
+        int[]dr ={-1,0,1,0};
+        int[]dc = {0,-1,0,1};
+        for(int row=0;row<n;row++){
+            for(int col=0;col<n;col++){
+                if(grid[row][col]==0)continue;
+                
+                for(int i=0;i<4;i++){
+                    int adjR =row + dr[i];
+                    int adjC = col + dc[i];
+                    if(isValid(adjR,adjC,n) && grid[adjR][adjC]==1){
+                        int node = row*n + col;
+                        int adjNode = adjR*n + adjC;
+                        ds.union(node,adjNode);
+                    }
+                }
+            }
+        }
+        int maxIsland =0;
+        for(int row=0;row<n;row++){
+            for(int col=0;col<n;col++){
+                if(grid[row][col]==1)continue;
+                HashSet<Integer> set = new HashSet<>();
+                int island=1;
+                for(int i=0;i<4;i++){
+                    int adjR = row + dr[i];
+                    int adjC = col + dc[i];
+                    if(isValid(adjR,adjC,n) && grid[adjR][adjC]==1){
+                        
+                        int adjNode = adjR*n + adjC;
+                        set.add(ds.find(adjNode));
+                        
+                    }
 
-        for(int []d : dir){
-            size+= dfs(r+d[0],c+d[1],islandId);
+                }
+                for(int x : set){
+                    island+=ds.sizeOf(x);
+
+                }
+                maxIsland = Math.max(maxIsland,island);
+            }
         }
 
-        return size;
+        return maxIsland == 0 ? n*n : maxIsland ;
 
 
+        
     }
 }
