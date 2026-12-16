@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
+| [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hemant-rgb/DSA-Practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/hemant-rgb/DSA-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/hemant-rgb/DSA-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/hemant-rgb/DSA-Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/2476-closest-nodes-queries-in-a-binary-search-tree) |
 ## Binary Lifting
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/hemant-rgb/DSA-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/hemant-rgb/DSA-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/hemant-rgb/DSA-Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Dynamic Programming
 |  |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/hemant-rgb/DSA-Practice/tree/master/0547-number-of-provinces) |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
+| [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/hemant-rgb/DSA-Practice/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## String
 |  |
@@ -137,5 +141,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
