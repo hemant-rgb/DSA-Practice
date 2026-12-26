@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/0099-recover-binary-search-tree) |
 | [0173-binary-search-tree-iterator](https://github.com/hemant-rgb/DSA-Practice/tree/master/0173-binary-search-tree-iterator) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/hemant-rgb/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0450-delete-node-in-a-bst](https://github.com/hemant-rgb/DSA-Practice/tree/master/0450-delete-node-in-a-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/hemant-rgb/DSA-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/hemant-rgb/DSA-Practice/tree/master/0700-search-in-a-binary-search-tree) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/hemant-rgb/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0721-accounts-merge](https://github.com/hemant-rgb/DSA-Practice/tree/master/0721-accounts-merge) |
 | [0827-making-a-large-island](https://github.com/hemant-rgb/DSA-Practice/tree/master/0827-making-a-large-island) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hemant-rgb/DSA-Practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/hemant-rgb/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/hemant-rgb/DSA-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/hemant-rgb/DSA-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Graph Theory
@@ -158,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/hemant-rgb/DSA-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/hemant-rgb/DSA-Practice/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
